@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Coffee instructor reference documents">
+  <title>Coffee Instructor Documents</title>
+  <style>
+    :root { color-scheme: light; --ink: #29251f; --muted: #71695f; --paper: #fbf8f2; --card: #fff; --accent: #79513a; --line: #e8dfd3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { width: min(920px, calc(100% - 32px)); margin: 0 auto; padding: 64px 0; }
+    header { margin-bottom: 32px; }
+    .eyebrow { color: var(--accent); font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+    h1 { margin: 8px 0; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; }
+    .intro { max-width: 640px; color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+    a.card { display: block; min-height: 150px; padding: 22px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); color: inherit; text-decoration: none; transition: transform .15s ease, box-shadow .15s ease; }
+    a.card:hover, a.card:focus-visible { transform: translateY(-2px); box-shadow: 0 8px 24px #4b372014; outline: 2px solid var(--accent); outline-offset: 2px; }
+    .tag { color: var(--accent); font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    h2 { margin: 8px 0 4px; font-size: 1.15rem; }
+    .filename { color: var(--muted); font-size: .83rem; overflow-wrap: anywhere; }
+    footer { margin-top: 36px; color: var(--muted); font-size: .88rem; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">Reference library</div>
+      <h1>Coffee Instructor Documents</h1>
+      <p class="intro">コーヒー生産・地域別グレーディング資料を閲覧できます。カードを選択するとHTML資料が開きます。</p>
+    </header>
+    <section class="grid" aria-label="資料一覧">
+      <a class="card" href="coffee_grading_africa_a4.html"><span class="tag">Regional grading</span><h2>Africa</h2><div class="filename">coffee_grading_africa_a4.html</div></a>
+      <a class="card" href="coffee_grading_asia_a4.html"><span class="tag">Regional grading</span><h2>Asia</h2><div class="filename">coffee_grading_asia_a4.html</div></a>
+      <a class="card" href="coffee_grading_latin_america_a4.html"><span class="tag">Regional grading</span><h2>Latin America</h2><div class="filename">coffee_grading_latin_america_a4.html</div></a>
+      <a class="card" href="coffee_production_2022_23_A4_grading.html"><span class="tag">Production data</span><h2>Coffee Production 2022–23</h2><div class="filename">coffee_production_2022_23_A4_grading.html</div></a>
+    </section>
+    <footer>静的資料ページ · GitHub Pages</footer>
+  </main>
+</body>
+</html>
